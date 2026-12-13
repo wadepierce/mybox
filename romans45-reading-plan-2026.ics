@@ -489,17 +489,17 @@ URL:https://www.esv.org/Exodus+21-22;Psalm+18:46-50;Proverbs+6:26-29;Matthew+23:
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-02-06-208c63910bf043bb8205f48ebb2919f8@romans45-esv
-DTSTAMP:20260108T031706Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20260206
 DTEND;VALUE=DATE:20260207
 SUMMARY:Bible Reading — Feb 6
 DESCRIPTION:OT: Ex 23-24\nPsalm: 19:1-6\nProverbs: 6:30-31\nNT: Mt 23:23-
- 29\n\nRead on ESV.org:\nOT — https://www.esv.org/Exodus+23-24\nPsalm — h
+ 39\n\nRead on ESV.org:\nOT — https://www.esv.org/Exodus+23-24\nPsalm — h
  ttps://www.esv.org/Psalm+19:1-6\nProverbs — https://www.esv.org/Proverbs
- +6:30-31\nNT — https://www.esv.org/Matthew+23:23-29\n\nAll passages: htt
+ +6:30-31\nNT — https://www.esv.org/Matthew+23:23-39\n\nAll passages: htt
  ps://www.esv.org/Exodus+23-24\;Psalm+19:1-6\;Proverbs+6:30-31\;Matthew+2
- 3:23-29
-URL:https://www.esv.org/Exodus+23-24;Psalm+19:1-6;Proverbs+6:30-31;Matthew+23:23-29
+ 3:23-39
+URL:https://www.esv.org/Exodus+23-24;Psalm+19:1-6;Proverbs+6:30-31;Matthew+23:23-39
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-02-07-0cfb258e0e7640e58f991a1dcb852223@romans45-esv
@@ -1854,16 +1854,16 @@ URL:https://www.esv.org/2+Samuel+5-6;Psalm+63;Proverbs+16:16-17;John+5:1-23
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-05-18-84218ceabd4545b5a0abb0f7bec51b11@romans45-esv
-DTSTAMP:20260108T031706Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260519
 SUMMARY:Bible Reading — May 18
-DESCRIPTION:OT: 2 Sa 7-8\nPsalm: 64\nProverbs: 16:18-19\nNT: Jn 5:24-27\n
+DESCRIPTION:OT: 2 Sa 7-8\nPsalm: 64\nProverbs: 16:18-19\nNT: Jn 5:24-47\n
  \nRead on ESV.org:\nOT — https://www.esv.org/2+Samuel+7-8\nPsalm — https
  ://www.esv.org/Psalm+64\nProverbs — https://www.esv.org/Proverbs+16:18-1
- 9\nNT — https://www.esv.org/John+5:24-27\n\nAll passages: https://www.es
- v.org/2+Samuel+7-8\;Psalm+64\;Proverbs+16:18-19\;John+5:24-27
-URL:https://www.esv.org/2+Samuel+7-8;Psalm+64;Proverbs+16:18-19;John+5:24-27
+ 9\nNT — https://www.esv.org/John+5:24-47\n\nAll passages: https://www.es
+ v.org/2+Samuel+7-8\;Psalm+64\;Proverbs+16:18-19\;John+5:24-47
+URL:https://www.esv.org/2+Samuel+7-8;Psalm+64;Proverbs+16:18-19;John+5:24-47
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-05-19-ce7e6d296b1b4746a46af96a9babee47@romans45-esv
@@ -3285,17 +3285,17 @@ URL:https://www.esv.org/Ecclesiastes+11-12;Psalm+103:15-22;Proverbs+24:13-14;1+C
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-09-01-d88d942eb369400db6e2a1f48c7c1c69@romans45-esv
-DTSTAMP:20260108T031706Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Bible Reading — Sep 1
 DESCRIPTION:OT: So 1-2\nPsalm: 104:1-9\nProverbs: 24:15-16\nNT: 1 Co 11:1
- 7-18\n\nRead on ESV.org:\nOT — https://www.esv.org/Song+of+Solomon+1-2\n
+ 7-34\n\nRead on ESV.org:\nOT — https://www.esv.org/Song+of+Solomon+1-2\n
  Psalm — https://www.esv.org/Psalm+104:1-9\nProverbs — https://www.esv.or
- g/Proverbs+24:15-16\nNT — https://www.esv.org/1+Corinthians+11:17-18\n\n
+ g/Proverbs+24:15-16\nNT — https://www.esv.org/1+Corinthians+11:17-34\n\n
  All passages: https://www.esv.org/Song+of+Solomon+1-2\;Psalm+104:1-9\;Pr
- overbs+24:15-16\;1+Corinthians+11:17-18
-URL:https://www.esv.org/Song+of+Solomon+1-2;Psalm+104:1-9;Proverbs+24:15-16;1+Corinthians+11:17-18
+ overbs+24:15-16\;1+Corinthians+11:17-34
+URL:https://www.esv.org/Song+of+Solomon+1-2;Psalm+104:1-9;Proverbs+24:15-16;1+Corinthians+11:17-34
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-09-02-81919d7a58a84a918b6ddadf6a4d92a0@romans45-esv
@@ -4607,16 +4607,16 @@ URL:https://www.esv.org/Hosea+7-8;Psalm+139:7-12;Proverbs+29:20;2+John+1-13
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-38933ac73c05453a86caf8f77295a033@romans45-esv
-DTSTAMP:20260108T031706Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Bible Reading — Dec 9
-DESCRIPTION:OT: Ho 9-10\nPsalm: 139:13-16\nProverbs: 29:21\nNT: 3 Jn 1-14
+DESCRIPTION:OT: Ho 9-10\nPsalm: 139:13-16\nProverbs: 29:21\nNT: 3 Jn 1-15
  \n\nRead on ESV.org:\nOT — https://www.esv.org/Hosea+9-10\nPsalm — https
  ://www.esv.org/Psalm+139:13-16\nProverbs — https://www.esv.org/Proverbs+
- 29:21\nNT — https://www.esv.org/3+John+1-14\n\nAll passages: https://www
- .esv.org/Hosea+9-10\;Psalm+139:13-16\;Proverbs+29:21\;3+John+1-14
-URL:https://www.esv.org/Hosea+9-10;Psalm+139:13-16;Proverbs+29:21;3+John+1-14
+ 29:21\nNT — https://www.esv.org/3+John+1-15\n\nAll passages: https://www
+ .esv.org/Hosea+9-10\;Psalm+139:13-16\;Proverbs+29:21\;3+John+1-15
+URL:https://www.esv.org/Hosea+9-10;Psalm+139:13-16;Proverbs+29:21;3+John+1-15
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-5470dfc3b6c34c8db48822301dca2937@romans45-esv
@@ -4646,16 +4646,16 @@ URL:https://www.esv.org/Hosea+13-14;Psalm+140:1-5;Proverbs+29:23;Revelation+1
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-178e201003be42e38258c74bc7f40862@romans45-esv
-DTSTAMP:20260108T031706Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Bible Reading — Dec 12
-DESCRIPTION:OT: Jl 1-3\nPsalm: 140:6-13\nProverbs: 29:24\nNT: Re 21-22\n\
- nRead on ESV.org:\nOT — https://www.esv.org/Joel+1-3\nPsalm — https://ww
- w.esv.org/Psalm+140:6-13\nProverbs — https://www.esv.org/Proverbs+29:24\
- nNT — https://www.esv.org/Revelation+21-22\n\nAll passages: https://www.
- esv.org/Joel+1-3\;Psalm+140:6-13\;Proverbs+29:24\;Revelation+21-22
-URL:https://www.esv.org/Joel+1-3;Psalm+140:6-13;Proverbs+29:24;Revelation+21-22
+DESCRIPTION:OT: Jl 1-3\nPsalm: 140:6-13\nProverbs: 29:24\nNT: Re 2\n\nRea
+ d on ESV.org:\nOT — https://www.esv.org/Joel+1-3\nPsalm — https://www.es
+ v.org/Psalm+140:6-13\nProverbs — https://www.esv.org/Proverbs+29:24\nNT 
+ — https://www.esv.org/Revelation+2\n\nAll passages: https://www.esv.org/
+ Joel+1-3\;Psalm+140:6-13\;Proverbs+29:24\;Revelation+2
+URL:https://www.esv.org/Joel+1-3;Psalm+140:6-13;Proverbs+29:24;Revelation+2
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-2f59fd1093624604be1c8fecdb775e64@romans45-esv
